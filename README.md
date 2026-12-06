@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.jpeg" alt="setlors banner" width="91%" />
+<img src="./banner.jpeg" alt="setlors banner" width="100%" />
 
 
 <br />
@@ -24,7 +24,7 @@
 
 <br />
 
-<h2 align="center">━━━━━━━━━━━━━━━━━━ Tech Stack ━━━━━━━━━━━━━━━━━━</h2>
+<h2 align="center">━━━━━━━━━━━━━━━━━ Tech Stack ━━━━━━━━━━━━━━━━━</h2>
 
 <table>
 <tr>
