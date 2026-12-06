@@ -76,7 +76,7 @@
 </table>
 
 
-<h2 align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</h2>
+<h2 align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</h2>
 
 <img src="https://readme-tamagotchi.vercel.app/api/pet" alt="Tamagotchi" width="600" />
 
@@ -86,6 +86,6 @@
 <a href="https://readme-tamagotchi.vercel.app/api/act?type=play"><img src="https://img.shields.io/badge/Play-%2B15%20happy-6ec6ff?style=for-the-badge" alt="Play" /></a>
 <a href="https://readme-tamagotchi.vercel.app/api/act?type=clean"><img src="https://img.shields.io/badge/Clean-reset%20dirt-a98bff?style=for-the-badge" alt="Clean" /></a>
 
-<sub>Press a button, then refresh the page to see the result</sub>
+<sub>Press a button to take care of Zalupka <3 </sub>
 
 </div>
